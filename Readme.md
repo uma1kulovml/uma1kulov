@@ -1,106 +1,99 @@
-<!-- PROFILE HEADER WITH GRADIENT -->
+<!-- HEADER ANIMATION -->
+<div align="center">
+  
+<img src="https://readme-typing-svg.herokuapp.com?size=32&duration=2500&color=29F7FF&center=true&vCenter=true&width=800&lines=Ilyaz+%7C+Frontend+Developer;React+%7C+TypeScript+%7C+Tailwind;Beautiful+Animations+%7C+UI%2FUX+Magic;Creating+Modern+and+Smooth+Interfaces" />
+
+</div>
+
+<br/>
+
+<!-- GLASS CARD ABOUT SECTION -->
 <div align="center">
 
-## ✨ **Ilyaz — Frontend Developer**
-Modern UI • React • TypeScript • Animations • UX • Performance
+<img src="https://capsule-render.vercel.app/api?type=soft&color=00eaff&height=2" width="60%"/>
 
-<img src="https://github.com/uma1kulovml/portfolio/blob/main/header-gradient.svg" width="100%" />
+### 👋 Привет, я **Ilyaz**
+🔥 Фронтенд разработчик, который любит **красивые интерфейсы, анимации, плавность, современные эффекты**  
+Создаю UI, которые **запоминаются** и выглядят как работы с Awwwards.
+
+<img src="https://capsule-render.vercel.app/api?type=soft&color=00eaff&height=2" width="60%"/>
 
 </div>
 
 ---
 
-## 🌈 **Обо мне**
-Я — Frontend разработчик, создаю современные, быстрые и визуально стильные интерфейсы на React + TypeScript + Tailwind.  
-Люблю анимации, красивые UI, оптимизацию и продуманный UX.
+# 🌈 **Tech Stack (with animations)**  
+
+<div align="center">
+
+### 💠 FRONTEND
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,vite" height="64" />
+
+### 💠 DESIGN
+<img src="https://skillicons.dev/icons?i=figma,ps,ai,xd,ae,pr,blender" height="64" />
+
+### 💠 TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,vercel,nodejs,webpack,vscode" height="64" />
+
+</div>
 
 ---
 
-## 🔗 **Соцсети и Контакты**
-<div align="left">
+# ✨ **Animated Skill Badges**
+<div align="center">
 
-### 📱 Контакты
-- **Телефон:** +996 509 323259  
-- **Telegram:** [@Ilyaz](https://t.me/Ilyaz)  
-- **Instagram:** [@uma1kulovml](https://instagram.com/uma1kulovml)
+<img src="https://img.shields.io/badge/Animations-🔥-ff69b4?style=for-the-badge&logo=framer&logoColor=white&labelColor=111&color=00eaff">
+<img src="https://img.shields.io/badge/Frontend%20Master-⚡-00eaff?style=for-the-badge&logo=react&logoColor=00eaff&labelColor=111">
+<img src="https://img.shields.io/badge/Pixel%20Perfect-🎯-ff9800?style=for-the-badge&labelColor=111&color=ff9800">
+<img src="https://img.shields.io/badge/UI%2FUX-💎-a855f7?style=for-the-badge&labelColor=111&color=a855f7">
 
-### 🌐 Соцсети (с иконками)
+</div>
 
-<a href="https://t.me/Ilyaz" target="_blank">
-  <img height="36" src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png"/>
+---
+
+# 🎮 **My Mini-Game**
+Сделано на чистом Canvas + JavaScript.
+
+<div align="center">
+
+### ▶ **[НАЧАТЬ ИГРУ (PLAY GAME)](./game.html)**  
+✨ Полностью кастомный дизайн  
+✨ Плавная анимация  
+✨ Реактивное управление  
+
+</div>
+
+---
+
+# 📊 **GitHub Stats — Animated Neon**
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=uma1kulovml&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="165" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=uma1kulovml&theme=tokyonight&hide_border=true&background=00000000" height="165" />
+
+</div>
+
+---
+
+# 🌐 **Контакты (с иконками + glow)**
+<div align="center">
+
+<a href="https://t.me/uma1kulovml">
+  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111646.png" height="50" style="margin:10px; filter: drop-shadow(0 0 10px #00eaff);" />
 </a>
-<a href="https://instagram.com/uma1kulovml" target="_blank">
-  <img height="36" src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"/>
+
+<a href="https://instagram.com/uma1kulovml">
+  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" height="50" style="margin:10px; filter: drop-shadow(0 0 10px #ff00bb);" />
 </a>
+
 <a href="mailto:uma1kulovml8@gmail.com">
-  <img height="36" src="https://cdn-icons-png.flaticon.com/512/561/561127.png"/>
+  <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" height="50" style="margin:10px; filter: drop-shadow(0 0 10px #ffffff);" />
 </a>
 
 </div>
 
 ---
 
-## 🧠 **Навыки**
-### 🔹 Основное
-- HTML5 / CSS3  
-- JavaScript (ES6+)  
-- TypeScript  
-- React  
-- Redux  
-- Axios  
-- Tailwind CSS  
+# 🧊 **Разделитель с анимацией**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=120&section=footer" />
 
-### 🎨 Дизайн
-- Figma  
-- Adobe XD  
-- Canva  
-
----
-
-## 🎓 **Образование**
-- **A.Tagaev #18 school** — 2016–2025  
-- **OKURMEN IT** — 2025–2026  
-
----
-
-## 🚀 **Мои проекты**
-### 💼 Portfolio Website  
-React • Redux • TypeScript • Tailwind • Axios  
-
-### 🎬 Eles Pictures  
-Frontend на React + Tailwind.
-
----
-
-# 🎮 **Mini-Game (By Ilyaz)**  
-Сделана специально для README.  
-Мини-игра: *лови падающие шарики — управление мышью или стрелками.*  
-
-### ▶ **Запустить игру**
-👉 **[Play Mini-Game](./game.html)**
-
-(файл должен лежать рядом с README: `game.html`, `game.css`, `game.js`)
-
----
-
-## 🎨 Анимации и Красивый UI
-
-Этот README использует:
-- SVG-градиенты  
-- Анимации  
-- Иконки соцсетей  
-- Кнопку запуска игры  
-- Чистый современный дизайн  
-
----
-
-## 🧩 Немного обо мне
-Я люблю:
-- создавать красивые интерфейсы  
-- писать чистый, структурированный код  
-- экспериментировать с анимациями  
-- делать необычные элементы, как мини-игры в README  
-
----
-
-## ⭐ **Если тебе понравилось — ставь звезду ⭐ на репозиторий!**

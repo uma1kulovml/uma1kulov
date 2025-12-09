@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Catcher — Game</title>
+  <link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+<div class="container">
+  <h1 class="title">🎮 Mini Catcher Game</h1>
+  <p class="subtitle">Лови шарики — управление мышью или стрелками</p>
+
+  <div class="buttons">
+    <button id="startBtn">▶ Start</button>
+    <button id="restartBtn">🔄 Restart</button>
+  </div>
+
+  <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+  <div class="hud">
+    <p>⭐ Score: <span id="score">0</span></p>
+    <p>❤️ Lives: <span id="lives">3</span></p>
+    <p>🔥 Level: <span id="level">1</span></p>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
